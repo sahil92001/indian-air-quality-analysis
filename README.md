@@ -16,24 +16,27 @@
 
 
 ## Scope of Work
-**Deliverables**
-- KPIs
-- City risk tiers
-- Intervention window by months
-- Traning for Dashboard
-- Data Dictonary
-- Recommendations
-**This project does not include**
-- Methods to tackle the issue of high AQI
-- Does not answer how to reduce health risks or how to intervine
-**Milestones and Estimated date of Completion**
-- Cleaned the data (3Jan)
-- Exploration (5Jan)
-- Analysis (9Jan)
-- Dashboard (17Jan)
-- Recommendations (19Jan)
-- Final report (20Jan)
-**Estimated date for completion is 20-Jan 2027**
+- **Deliverables**
+    - KPIs
+    - City risk tiers
+    - Intervention window by months
+    - Training for Dashboard
+    - Data Dictionary
+    - Recommendations
+
+- **This project does not include**
+    - Methods to tackle the issue of high AQI
+    - Does not answer how to reduce health risks or how to intervene
+
+- **Milestones and Estimated date of Completion**
+    - Cleaned the data (3Jan)
+    - Exploration (5Jan)
+    - Analysis (9Jan)
+    - Dashboard (17Jan)
+    - Recommendations (19Jan)
+    - Final report (20Jan)
+
+- **Estimated date for completion is 20-Jan 2027**
 
 
 ## Questions for stakeholders
@@ -54,8 +57,8 @@
 
 ## Training 
 
-## Data Dictonary/Notes
-- Since there is no data for population the results are not based of population at all
+## Data Dictionary/Notes
+- Since there is no data for population the results are not based on population at all.
 
 ## Repository guide and how to reproduce
 Data source: [CPCB via Kaggle (Rohan Rao)](https://www.kaggle.com/datasets/rohanrao/air-quality-data-in-india).
