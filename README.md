@@ -62,21 +62,28 @@ rows missing these data will be removed.Buth when i checked the number of valid 
 ## Data Notes and Limitations
 - **Missing AQI Data:** 
     - Significant percentage of rows are missing AQI data, Percentage is given below.
-        - Missing percentage in city_day: 15.85%
-        - Missing percentage in city_hour: 18.23%
-        - Missing percentage in station_day: 19.45%
-        - Missing percentage in station_hour: 22.02%
-    - The missing data will create biased output since the number of datapoints for AQI vary a lot in all of the files. Number of datapoints for city_day are listed below the rest are in the audit_and_cleaning notebook. 
-            - City        Datapoints
-        - Hyderabad        1618
-        - Delhi            1224
-        - Visakhapatnam    1131
-        - Amaravati         646
-        - Amritsar          636
-        - Kolkata           394
-        - Chandigarh        277
-        - Patna             191
-        - Gurugram          119
+        | Dataset | Missing Percentage |
+        | :--- | ---: |
+        | city_day | 15.85% |
+        | city_hour | 18.23% |
+        | station_day | 19.45% |
+        | station_hour | 22.02% |
+
+
+    - The missing data will create biased output since the number of datapoints for AQI vary a lot in all of the files. Number of datapoints for city_day are listed below the rest are in the audit_and_cleaning notebook.     
+        | City | Datapoints |
+        | :--- | ---: |
+        | Hyderabad | 1,618 |
+        | Delhi | 1,224 |
+        | Visakhapatnam | 1,131 |
+        | Amaravati | 646 |
+        | Amritsar | 636 |
+        | Kolkata | 394 |
+        | Chandigarh | 277 |
+        | Patna | 191 |
+        | Gurugram | 119 |
+
+
 
 
 ## Training 
