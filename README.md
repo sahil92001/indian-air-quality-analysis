@@ -27,6 +27,7 @@
 - **This project does not include**
     - Methods to tackle the issue of high AQI
     - Does not answer how to reduce health risks or how to intervene
+    - Since there is no data for population the results are not based on population at all.
 
 - **Milestones and Estimated date of Completion**
     - Cleaned the data (3Jan)
@@ -43,6 +44,7 @@
 
 
 ## KPIs and Metrics 
+- Monthly average AQI
 
 ## Approach
 -After getting the data and making the structure for project folder I wrote what the problem is and who the stakeholder is after this I wrote the scope of work.
@@ -51,14 +53,36 @@
 
 ## Recommendations
 
-## Limitations
+
 
 ## Decision log
+- **Removing rows with Missing AQI Data?:** Since AQI Levels and Bucket are necessary for creating Metric for deciding which city to priortize 
+rows missing these data will be removed.Buth when i checked the number of valid datapoints the range is too wide (eg.-1618 for Hyderabad and simultaneously 119 for Gurugram), now i am thinking how can i use this data without creating bias or skewered results.
+
+## Data Notes and Limitations
+- **Missing AQI Data:** 
+    - Significant percentage of rows are missing AQI data, Percentage is given below.
+        Missing percentage in city_day: 15.85%
+        Missing percentage in city_hour: 18.23%
+        Missing percentage in station_day: 19.45%
+        Missing percentage in station_hour: 22.02%
+    - The missing data will create biased output since the number of datapoints for AQI vary a lot in all of the files. Number of datapoints for city_day are listed below the rest are in the audit_and_cleaning notebook. 
+        City        Datapoints
+    Hyderabad        1618
+    Delhi            1224
+    Visakhapatnam    1131
+    Amaravati         646
+    Amritsar          636
+    Kolkata           394
+    Chandigarh        277
+    Patna             191
+    Gurugram          119
+
 
 ## Training 
 
-## Data Dictionary/Notes
-- Since there is no data for population the results are not based on population at all.
+
+                    
 
 ## Repository guide and how to reproduce
 Data source: [CPCB via Kaggle (Rohan Rao)](https://www.kaggle.com/datasets/rohanrao/air-quality-data-in-india).
